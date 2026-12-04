@@ -45,7 +45,8 @@ const semanticVersion = tagVersion ?? packageVersion;
 const versionName = `v${semanticVersion}`;
 const shortSha = githubSha.slice(0, 7);
 const releaseRef = tagVersion ? `tag:${githubRefName}` : `commit:${shortSha}`;
-const releaseName = versionName;
+// Incluye el commit: un reintento solo saltea la subida si Play ya tiene este mismo código.
+const releaseName = `${versionName} (${shortSha})`;
 
 const semverMatch = semanticVersion.match(/^(\d+)\.(\d+)\.(\d+)$/);
 
