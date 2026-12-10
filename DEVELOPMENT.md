@@ -73,3 +73,7 @@ Notas:
 - `npm run lint`
 - `npm run test`
 - `npm run build`
+
+## Entrega
+
+`ci.yml` valida los PR hacia `dev` y `main`. Al integrar `release/X.Y.Z` en `main`, `build-and-deploy.yml` publica la web en Firebase Hosting y el bundle en Google Play, y despues crea el tag y la GitHub Release. La ejecucion manual desde `main` reintenta y permite elegir track y estado de Play. Los tags manuales ya no publican.
