@@ -28,23 +28,17 @@ function buildNotes(locale) {
     "en-US": [
       `What's new in ${versionName}`,
       "",
-      "- Refined spacing and visual balance across home, favorites, and detail screens.",
-      "- Improved backgrounds, headers, and safe-area behavior for a cleaner mobile feel.",
-      "- Polished filters, chips, and shared UI styles for a more consistent browsing experience.",
+      "- Internal improvements to how the app is built and published.",
     ].join("\n"),
     "es-419": [
       `Novedades de ${versionName}`,
       "",
-      "- Refinamos espaciados y balance visual en home, favoritos y detalle de alojamiento.",
-      "- Mejoramos fondos, headers y comportamiento de safe area para una vista mobile mas prolija.",
-      "- Pulimos filtros, chips y estilos compartidos para que navegar se sienta mas consistente.",
+      "- Mejoras internas en la forma de compilar y publicar la app.",
     ].join("\n"),
     "es-US": [
       `Novedades de ${versionName}`,
       "",
-      "- Refinamos espaciados y balance visual en home, favoritos y detalle de alojamiento.",
-      "- Mejoramos fondos, headers y comportamiento de safe area para una vista mobile mas prolija.",
-      "- Pulimos filtros, chips y estilos compartidos para que navegar se sienta mas consistente.",
+      "- Mejoras internas en la forma de compilar y publicar la app.",
     ].join("\n"),
   };
 
