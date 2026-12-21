@@ -67,7 +67,6 @@ Notas:
 - `src/app/destinations`: modelos y servicios de destinos
 - `src/app/shared`: servicios transversales como storage, tema, nav y toast
 - `src/app/tabs`: navegacion principal mobile-first
-- `src/architecture`: visor interactivo del diagrama de arquitectura, copiado de `modo-playa-platform` y publicado en `/architecture/`
 
 ## Validacion minima antes de cerrar cambios
 
