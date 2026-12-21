@@ -67,6 +67,7 @@ Notes:
 - `src/app/destinations`: destination models and services
 - `src/app/shared`: cross-cutting services such as storage, theme, nav, and toast
 - `src/app/tabs`: mobile-first primary navigation
+- `src/architecture`: interactive architecture diagram viewer, copied from `modo-playa-platform` and served at `/architecture/`
 
 ## Minimum validation before closing changes
 

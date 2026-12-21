@@ -33,6 +33,11 @@
                 "glob": "**/*",
                 "input": "src/assets",
                 "output": "assets"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/architecture",
+                "output": "architecture"
               }
             ],
             "styles": ["src/global.scss", "src/theme/variables.scss"],
