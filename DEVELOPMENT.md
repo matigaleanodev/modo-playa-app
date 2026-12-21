@@ -67,9 +67,14 @@ Notas:
 - `src/app/destinations`: modelos y servicios de destinos
 - `src/app/shared`: servicios transversales como storage, tema, nav y toast
 - `src/app/tabs`: navegacion principal mobile-first
+- `src/architecture`: visor interactivo del diagrama de arquitectura, copiado de `modo-playa-platform` y publicado en `/architecture/`
 
 ## Validacion minima antes de cerrar cambios
 
 - `npm run lint`
 - `npm run test`
 - `npm run build`
+
+## Entrega
+
+`ci.yml` valida los PR hacia `dev` y `main`. Al integrar `release/X.Y.Z` en `main`, `build-and-deploy.yml` publica la web en Firebase Hosting y el bundle en Google Play, y despues crea el tag y la GitHub Release. La ejecucion manual desde `main` reintenta y permite elegir track y estado de Play. Los tags manuales ya no publican.

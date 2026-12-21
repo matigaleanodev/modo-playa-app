@@ -67,9 +67,14 @@ Notes:
 - `src/app/destinations`: destination models and services
 - `src/app/shared`: cross-cutting services such as storage, theme, nav, and toast
 - `src/app/tabs`: mobile-first primary navigation
+- `src/architecture`: interactive architecture diagram viewer, copied from `modo-playa-platform` and served at `/architecture/`
 
 ## Minimum validation before closing changes
 
 - `npm run lint`
 - `npm run test`
 - `npm run build`
+
+## Delivery
+
+`ci.yml` validates PRs into `dev` and `main`. When `release/X.Y.Z` is merged into `main`, `build-and-deploy.yml` publishes the web app to Firebase Hosting and the bundle to Google Play, then creates the tag and GitHub Release. A manual run from `main` retries and lets you choose the Play track and status. Manually pushed tags no longer publish.
